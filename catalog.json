@@ -38,7 +38,7 @@
       "trailMapUrl": "https://sviyaga-hills.com/karta-kurorta",
       "status": {
         "date": "2026-12-21",
-        "text": "Синяя №1 и красная №3. Подъёмники 14:00–20:00; кассы 14:00–19:00; основной прокат 14:00–18:30. Часы местные.",
+        "text": "Услуги канатных дорог: 14:00-20:00\nСиняя трасса № \"1\"\nКрасная трасса № \"3\"\nКассы подъемников:\nЦентральная - 14:00-19:00\nНижняя- 14:00-19:00\nПункты оборудования в прокат: 14:00-18:30\nосновной\nРестораны и кафе:\nКафе \"Зоя на лыжах\" - 10:00-20:00\nКафе \"Зоя на склоне\" - 14:00-20:00\nЧасы местные; уточняйте перед поездкой.",
         "source": "https://sviyaga-hills.com/aktualnaya-ezhednevnaya-informaciya"
       },
       "priceDate": "21.12.2026",
@@ -350,8 +350,8 @@
       ],
       "status": {
         "date": "2026-12-21",
-        "text": "По свежему сообщению оператора: температура ниже −25 °C, подъёмники не работают до потепления. Возобновление работы не подтверждено. На старте сезона 19 декабря были открыты Учебная, Турист и Гигант; другие трассы и фрирайд были запрещены.",
-        "source": "https://www.instagram.com/gubahasport/p/DhM8OpLtjji/"
+        "text": "Оператор сообщил об ограничении: Друзья, сегодня погода в «Губахе» по-настоящему суровая – столбик термометра опустился ниже -25 °C☃️ По регламенту и требованиям безопасности работа канатных дорог при температуре ниже -25 °C запрещена, поэтому сегодня мы не запускаем подъёмники до потепления. Бережём и технику, и ваше здоровье! 🙏 Как только температура поднимется до комфортных и разрешённых значений, мы запустим подъемники. 📅 Сохраняйте актуальный график работы подъёмников курорта на сезон: ПН: 11:00 – 18:00 ВТ – ЧТ: 10:00 – 18:00 ПТ: 10:00 – 20:00 СБ: 10:00 – 21:00 ВС: 10:00 – 18:00 Одевайтесь теплее, пейте горячий чай и до скорой встречи на склонах! ⛷🏂\nВозобновление работы не подтверждено; проверьте источник.",
+        "source": "https://t.me/gubaha_sport/5582"
       },
       "schedule": "Сезонный график: пн 11–18, вт–чт 10–18, пт 10–20, сб 10–21, вс 10–18 (местное время). Зависит от условий.",
       "instagram": "https://www.instagram.com/gubahasport/p/DhM8OpLtjji/"
@@ -530,5 +530,79 @@
       "rates": "https://uslugi.yandex.ru/profile/KustySugrobyNaKlubnoj-3211680",
       "price": "500/1 000 ₽ за сутки (будни/выходные) · проверка 12.12.2026"
     }
-  ]
+  ],
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-21T09:05:51.785Z",
+  "sourceChecks": {
+    "sv": {
+      "source": "https://sviyaga-hills.com/aktualnaya-ezhednevnaya-informaciya",
+      "checkedAt": "2026-12-21T09:05:51.785Z",
+      "state": "verified"
+    },
+    "med": {
+      "source": "https://goramednaya.ru/",
+      "checkedAt": "2026-12-21T09:05:51.785Z",
+      "state": "review-only",
+      "fingerprint": "48d26f8897a2fce593af5db340f2b87d3d90f0d332e1f6f48ba46f14be848f4e",
+      "needsReview": false,
+      "etag": "\"9f9c1-6631ecd96c85a-gzip\"",
+      "lastModified": "Mon, 21 Dec 2026 06:16:49 GMT",
+      "reason": "Нет проверенного машиночитаемого формата. Последние подтверждённые данные сохранены."
+    },
+    "yan": {
+      "source": "https://t.me/s/tatneft_zabota",
+      "checkedAt": "2026-12-21T09:05:51.785Z",
+      "state": "review-only",
+      "fingerprint": "f39cb01a27c9cafff1d6ec21147c388f48feb10096094c292824c2da5b883de7",
+      "needsReview": false,
+      "reason": "Нет проверенного машиночитаемого формата. Последние подтверждённые данные сохранены."
+    },
+    "abz": {
+      "source": "https://t.me/s/abzakovocom",
+      "checkedAt": "2026-12-21T09:05:51.785Z",
+      "state": "review-only",
+      "fingerprint": "56911db2793d9fdfa6c088cd0316bbc36c70ca2ae5c70b91a8c61ba83fb6c494",
+      "needsReview": false,
+      "reason": "Нет проверенного машиночитаемого формата. Последние подтверждённые данные сохранены."
+    },
+    "mrat": {
+      "source": "https://mratkino.ski-rb.ru/",
+      "checkedAt": "2026-12-21T09:05:51.785Z",
+      "state": "fetch-failed"
+    },
+    "tak": {
+      "source": "https://t.me/s/takmansnow",
+      "checkedAt": "2026-12-21T09:05:51.785Z",
+      "state": "unconfirmed"
+    },
+    "nec": {
+      "source": "https://kurortnechkino.ru/slopes-map",
+      "checkedAt": "2026-12-21T09:05:51.785Z",
+      "state": "review-only",
+      "fingerprint": "90b824b0c720c1d46aa3ff72e54057b3e63a68333b258da270ee2f124138bf7e",
+      "needsReview": false,
+      "etag": "\"549c5-662e8097cdb4d-gzip\"",
+      "lastModified": "Fri, 18 Dec 2026 12:56:31 GMT",
+      "reason": "Интерактивная карта не содержит проверенной даты."
+    },
+    "che": {
+      "source": "https://chekeril.ru/winter",
+      "checkedAt": "2026-12-21T09:05:51.785Z",
+      "state": "review-only",
+      "fingerprint": "21d54195b2da92dfcfc4d9b87fe4e0afa0d41e4238343c6a4d4f82aa6bfc10d8",
+      "needsReview": false,
+      "etag": "\"15cd5h59r9pktz4\"",
+      "reason": "Нет проверенного машиночитаемого формата. Последние подтверждённые данные сохранены."
+    },
+    "gub": {
+      "source": "https://t.me/s/gubaha_sport",
+      "checkedAt": "2026-12-21T09:05:51.785Z",
+      "state": "verified"
+    },
+    "geb": {
+      "source": "https://t.me/s/gebrei_perm",
+      "checkedAt": "2026-12-21T09:05:51.785Z",
+      "state": "unconfirmed"
+    }
+  }
 }
