@@ -1,0 +1,8 @@
+name = "sklon-ryadom-feed"
+main = "worker.mjs"
+compatibility_date = "2026-12-01"
+[triggers]
+crons = ["*/30 * * * *"]
+[[kv_namespaces]]
+binding = "CATALOG"
+id = "REPLACE_WITH_YOUR_KV_NAMESPACE_ID"
