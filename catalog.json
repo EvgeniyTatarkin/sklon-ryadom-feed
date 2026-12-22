@@ -532,23 +532,26 @@
     }
   ],
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T19:48:41.368Z",
+  "generatedAt": "2026-12-22T02:08:16.733Z",
   "sourceChecks": {
     "sv": {
       "source": "https://sviyaga-hills.com/aktualnaya-ezhednevnaya-informaciya",
-      "checkedAt": "2026-12-21T19:48:41.368Z",
-      "state": "verified"
+      "checkedAt": "2026-12-22T02:08:16.733Z",
+      "state": "unconfirmed"
     },
     "med": {
       "source": "https://goramednaya.ru/",
-      "checkedAt": "2026-12-21T19:48:41.368Z",
-      "state": "fetch-failed",
+      "checkedAt": "2026-12-22T02:08:16.733Z",
+      "state": "review-only",
       "fingerprint": "48d26f8897a2fce593af5db340f2b87d3d90f0d332e1f6f48ba46f14be848f4e",
-      "needsReview": false
+      "needsReview": false,
+      "etag": "\"9f9c1-6631ecd97a635-gzip\"",
+      "lastModified": "Mon, 21 Dec 2026 06:16:49 GMT",
+      "reason": "Нет проверенного машиночитаемого формата. Последние подтверждённые данные сохранены."
     },
     "yan": {
       "source": "https://t.me/s/tatneft_zabota",
-      "checkedAt": "2026-12-21T19:48:41.368Z",
+      "checkedAt": "2026-12-22T02:08:16.733Z",
       "state": "changed-needs-review",
       "fingerprint": "b14b439b8a3c7d47b2b4a3ed5d6abd7a43e88c35da218df0016b035c7fcc7c87",
       "needsReview": true,
@@ -556,7 +559,7 @@
     },
     "abz": {
       "source": "https://t.me/s/abzakovocom",
-      "checkedAt": "2026-12-21T19:48:41.368Z",
+      "checkedAt": "2026-12-22T02:08:16.733Z",
       "state": "changed-needs-review",
       "fingerprint": "56fffc9c12dd93e68fc23e9e0b2b91f8004d38005db2ff418020dfb905677483",
       "needsReview": true,
@@ -564,24 +567,27 @@
     },
     "mrat": {
       "source": "https://mratkino.ski-rb.ru/",
-      "checkedAt": "2026-12-21T19:48:41.368Z",
+      "checkedAt": "2026-12-22T02:08:16.733Z",
       "state": "fetch-failed"
     },
     "tak": {
       "source": "https://t.me/s/takmansnow",
-      "checkedAt": "2026-12-21T19:48:41.368Z",
+      "checkedAt": "2026-12-22T02:08:16.733Z",
       "state": "unconfirmed"
     },
     "nec": {
       "source": "https://kurortnechkino.ru/slopes-map",
-      "checkedAt": "2026-12-21T19:48:41.368Z",
-      "state": "fetch-failed",
+      "checkedAt": "2026-12-22T02:08:16.733Z",
+      "state": "review-only",
       "fingerprint": "90b824b0c720c1d46aa3ff72e54057b3e63a68333b258da270ee2f124138bf7e",
-      "needsReview": false
+      "needsReview": false,
+      "etag": "\"54a02-66323cd2d472f-gzip\"",
+      "lastModified": "Mon, 21 Dec 2026 12:14:37 GMT",
+      "reason": "Интерактивная карта не содержит проверенной даты."
     },
     "che": {
       "source": "https://chekeril.ru/winter",
-      "checkedAt": "2026-12-21T19:48:41.368Z",
+      "checkedAt": "2026-12-22T02:08:16.733Z",
       "state": "review-only",
       "fingerprint": "21d54195b2da92dfcfc4d9b87fe4e0afa0d41e4238343c6a4d4f82aa6bfc10d8",
       "needsReview": false,
@@ -590,12 +596,12 @@
     },
     "gub": {
       "source": "https://t.me/s/gubaha_sport",
-      "checkedAt": "2026-12-21T19:48:41.368Z",
+      "checkedAt": "2026-12-22T02:08:16.733Z",
       "state": "unconfirmed"
     },
     "geb": {
       "source": "https://t.me/s/gebrei_perm",
-      "checkedAt": "2026-12-21T19:48:41.368Z",
+      "checkedAt": "2026-12-22T02:08:16.733Z",
       "state": "unconfirmed"
     }
   }
