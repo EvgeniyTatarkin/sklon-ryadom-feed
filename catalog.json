@@ -37,8 +37,8 @@
       ],
       "trailMapUrl": "https://sviyaga-hills.com/karta-kurorta",
       "status": {
-        "date": "2026-12-23",
-        "text": "Услуги канатных дорог: 10:00-20:00\nСиняя трасса № \"1\"\nКрасная трасса № \"3\"\nКассы подъемников:\nЦентральная - 10:00-19:00\nНижняя- 10:00-19:00\nПункты оборудования в прокат: 10:00-18:30\nосновной\nРестораны и кафе:\nКафе \"Зоя на лыжах\" - 10:00-20:00\nКафе \"Зоя на склоне\" - 10:00-20:00\nЧасы местные; уточняйте перед поездкой.",
+        "date": "2026-12-24",
+        "text": "Услуги канатных дорог: 10:00-20:00\nСиняя трасса № \"1\"\nКрасная трасса № \"3\"\nКассы подъемников:\nЦентральная - 10:00-19:00\nНижняя- 10:00-19:00\nПункты оборудования в прокат: 10:00-18:30\nосновной\nИнструкторская служба: 10:00-19:00\nРестораны и кафе:\nКафе \"Зоя на лыжах\" - 09:00-20:00\nКафе \"Зоя на склоне\" - 10:00-20:00\nЧасы местные; уточняйте перед поездкой.",
         "source": "https://sviyaga-hills.com/aktualnaya-ezhednevnaya-informaciya"
       },
       "priceDate": "21.12.2026",
@@ -532,26 +532,26 @@
     }
   ],
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T00:19:13.447Z",
+  "generatedAt": "2026-12-24T08:48:25.157Z",
   "sourceChecks": {
     "sv": {
       "source": "https://sviyaga-hills.com/aktualnaya-ezhednevnaya-informaciya",
-      "checkedAt": "2026-12-24T00:19:13.447Z",
-      "state": "unconfirmed"
+      "checkedAt": "2026-12-24T08:48:25.157Z",
+      "state": "verified"
     },
     "med": {
       "source": "https://goramednaya.ru/",
-      "checkedAt": "2026-12-24T00:19:13.447Z",
+      "checkedAt": "2026-12-24T08:48:25.157Z",
       "state": "changed-needs-review",
       "fingerprint": "5e6f2c05e3cac4edaaed6f2adc52779dbbbfa4bf136175c49178768f403a71cc",
       "needsReview": true,
-      "etag": "\"9fa9f-6634d8240efe9-gzip\"",
+      "etag": "\"9fa9f-6634d823fdd18-gzip\"",
       "lastModified": "Wed, 23 Dec 2026 14:00:09 GMT",
       "reason": "Нет проверенного машиночитаемого формата. Последние подтверждённые данные сохранены."
     },
     "yan": {
       "source": "https://t.me/s/tatneft_zabota",
-      "checkedAt": "2026-12-24T00:19:13.447Z",
+      "checkedAt": "2026-12-24T08:48:25.157Z",
       "state": "changed-needs-review",
       "fingerprint": "e6d9ba0a616946e91bb1e14bff48046f3cda362b7f2e6d71d5b937b79bcb1e99",
       "needsReview": true,
@@ -559,35 +559,35 @@
     },
     "abz": {
       "source": "https://t.me/s/abzakovocom",
-      "checkedAt": "2026-12-24T00:19:13.447Z",
+      "checkedAt": "2026-12-24T08:48:25.157Z",
       "state": "changed-needs-review",
-      "fingerprint": "eb448a65d6a0a45c24d60366fb2f68ed106de8d81039a06854cc94e75c84f27c",
+      "fingerprint": "354f08c416adaa3893aa85011e02cc628646960b5903ed499e0aa3508c9a6ec0",
       "needsReview": true,
       "reason": "Нет проверенного машиночитаемого формата. Последние подтверждённые данные сохранены."
     },
     "mrat": {
       "source": "https://mratkino.ski-rb.ru/",
-      "checkedAt": "2026-12-24T00:19:13.447Z",
+      "checkedAt": "2026-12-24T08:48:25.157Z",
       "state": "fetch-failed"
     },
     "tak": {
       "source": "https://t.me/s/takmansnow",
-      "checkedAt": "2026-12-24T00:19:13.447Z",
+      "checkedAt": "2026-12-24T08:48:25.157Z",
       "state": "unconfirmed"
     },
     "nec": {
       "source": "https://kurortnechkino.ru/slopes-map",
-      "checkedAt": "2026-12-24T00:19:13.447Z",
+      "checkedAt": "2026-12-24T08:48:25.157Z",
       "state": "review-only",
       "fingerprint": "90b824b0c720c1d46aa3ff72e54057b3e63a68333b258da270ee2f124138bf7e",
       "needsReview": false,
-      "etag": "\"549e6-6634a52fd2fa7-gzip\"",
-      "lastModified": "Wed, 23 Dec 2026 10:12:11 GMT",
+      "etag": "\"549e6-6635c40aab4f9-gzip\"",
+      "lastModified": "Thu, 24 Dec 2026 07:35:33 GMT",
       "reason": "Интерактивная карта не содержит проверенной даты."
     },
     "che": {
       "source": "https://chekeril.ru/winter",
-      "checkedAt": "2026-12-24T00:19:13.447Z",
+      "checkedAt": "2026-12-24T08:48:25.157Z",
       "state": "review-only",
       "fingerprint": "21d54195b2da92dfcfc4d9b87fe4e0afa0d41e4238343c6a4d4f82aa6bfc10d8",
       "needsReview": false,
@@ -596,12 +596,12 @@
     },
     "gub": {
       "source": "https://t.me/s/gubaha_sport",
-      "checkedAt": "2026-12-24T00:19:13.447Z",
+      "checkedAt": "2026-12-24T08:48:25.157Z",
       "state": "unconfirmed"
     },
     "geb": {
       "source": "https://t.me/s/gebrei_perm",
-      "checkedAt": "2026-12-24T00:19:13.447Z",
+      "checkedAt": "2026-12-24T08:48:25.157Z",
       "state": "unconfirmed"
     }
   }
