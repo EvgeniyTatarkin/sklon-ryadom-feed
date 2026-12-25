@@ -37,8 +37,8 @@
       ],
       "trailMapUrl": "https://sviyaga-hills.com/karta-kurorta",
       "status": {
-        "date": "2026-12-24",
-        "text": "Услуги канатных дорог: 10:00-20:00\nСиняя трасса № \"1\"\nКрасная трасса № \"3\"\nКассы подъемников:\nЦентральная - 10:00-19:00\nНижняя- 10:00-19:00\nПункты оборудования в прокат: 10:00-18:30\nосновной\nИнструкторская служба: 10:00-19:00\nРестораны и кафе:\nКафе \"Зоя на лыжах\" - 09:00-20:00\nКафе \"Зоя на склоне\" - 10:00-20:00\nЧасы местные; уточняйте перед поездкой.",
+        "date": "2026-12-25",
+        "text": "Услуги канатных дорог: 10:00-21:00\nСиняя трасса № \"1\"\nКрасная трасса № \"3\"\nКассы подъемников:\nЦентральная - 10:00-20:00\nНижняя- 10:00-20:00\nПункты оборудования в прокат: 10:00-19:30\nосновной\nИнструкторская служба: 10:00-20:00\nРестораны и кафе:\nКафе \"Зоя на лыжах\" - 09:00-21:00\nКафе \"Зоя на склоне\" - 10:00-21:00\nЧасы местные; уточняйте перед поездкой.",
         "source": "https://sviyaga-hills.com/aktualnaya-ezhednevnaya-informaciya"
       },
       "priceDate": "21.12.2026",
@@ -532,16 +532,16 @@
     }
   ],
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T22:50:39.892Z",
+  "generatedAt": "2026-12-25T05:56:19.081Z",
   "sourceChecks": {
     "sv": {
       "source": "https://sviyaga-hills.com/aktualnaya-ezhednevnaya-informaciya",
-      "checkedAt": "2026-12-24T22:50:39.892Z",
-      "state": "unconfirmed"
+      "checkedAt": "2026-12-25T05:56:19.081Z",
+      "state": "verified"
     },
     "med": {
       "source": "https://goramednaya.ru/",
-      "checkedAt": "2026-12-24T22:50:39.892Z",
+      "checkedAt": "2026-12-25T05:56:19.081Z",
       "state": "changed-needs-review",
       "fingerprint": "5e6f2c05e3cac4edaaed6f2adc52779dbbbfa4bf136175c49178768f403a71cc",
       "needsReview": true,
@@ -551,7 +551,7 @@
     },
     "yan": {
       "source": "https://t.me/s/tatneft_zabota",
-      "checkedAt": "2026-12-24T22:50:39.892Z",
+      "checkedAt": "2026-12-25T05:56:19.081Z",
       "state": "changed-needs-review",
       "fingerprint": "66f5e3b17385757e594f95f3886a7b746c81fd34e0d50718effd2fa0c3a382d5",
       "needsReview": true,
@@ -559,25 +559,25 @@
     },
     "abz": {
       "source": "https://t.me/s/abzakovocom",
-      "checkedAt": "2026-12-24T22:50:39.892Z",
+      "checkedAt": "2026-12-25T05:56:19.081Z",
       "state": "changed-needs-review",
-      "fingerprint": "79cf2e7ceac79f6fa598e5ce59c9f3d6c9aafb8499dac24da1ce9036ce120ccc",
+      "fingerprint": "47b2abdab55141c62db5d316a10a8d31c788b12d42219e3619d1f39034c9679f",
       "needsReview": true,
       "reason": "Нет проверенного машиночитаемого формата. Последние подтверждённые данные сохранены."
     },
     "mrat": {
       "source": "https://mratkino.ski-rb.ru/",
-      "checkedAt": "2026-12-24T22:50:39.892Z",
+      "checkedAt": "2026-12-25T05:56:19.081Z",
       "state": "fetch-failed"
     },
     "tak": {
       "source": "https://t.me/s/takmansnow",
-      "checkedAt": "2026-12-24T22:50:39.892Z",
+      "checkedAt": "2026-12-25T05:56:19.081Z",
       "state": "unconfirmed"
     },
     "nec": {
       "source": "https://kurortnechkino.ru/slopes-map",
-      "checkedAt": "2026-12-24T22:50:39.892Z",
+      "checkedAt": "2026-12-25T05:56:19.081Z",
       "state": "review-only",
       "fingerprint": "90b824b0c720c1d46aa3ff72e54057b3e63a68333b258da270ee2f124138bf7e",
       "needsReview": false,
@@ -587,7 +587,7 @@
     },
     "che": {
       "source": "https://chekeril.ru/winter",
-      "checkedAt": "2026-12-24T22:50:39.892Z",
+      "checkedAt": "2026-12-25T05:56:19.081Z",
       "state": "review-only",
       "fingerprint": "21d54195b2da92dfcfc4d9b87fe4e0afa0d41e4238343c6a4d4f82aa6bfc10d8",
       "needsReview": false,
@@ -596,12 +596,12 @@
     },
     "gub": {
       "source": "https://t.me/s/gubaha_sport",
-      "checkedAt": "2026-12-24T22:50:39.892Z",
+      "checkedAt": "2026-12-25T05:56:19.081Z",
       "state": "unconfirmed"
     },
     "geb": {
       "source": "https://t.me/s/gebrei_perm",
-      "checkedAt": "2026-12-24T22:50:39.892Z",
+      "checkedAt": "2026-12-25T05:56:19.081Z",
       "state": "unconfirmed"
     }
   }
