@@ -38,8 +38,8 @@
       "trailMapUrl": "https://sviyaga-hills.com/karta-kurorta",
       "status": {
         "date": "2026-12-31",
-        "text": "31.12.2026 по сообщению курорта (местное время, МСК): канатные дороги 09:00–21:00; синяя трасса №1 — отдельно 09:00–02:00 1 января. Красная №3, учебный склон, тюбинг на верхнем плато. Кассы: центральная 09:00–20:00, нижняя 09:00–01:00 1 января. Прокат 09:00–19:30 (основной и для проживающих), инструкторы 09:00–20:00. Кафе «Зоя на лыжах» 09:00–20:00, «Зоя на склоне» 10:00–20:00, ресторан «Сойка» 08:00–01:00 1 января. Часы действуют на указанную дату; уточняйте перед поездкой.",
-        "source": "https://t.me/svhills/4936"
+        "text": "Услуги канатных дорог: 09:00-21:00\nСиняя трасса № \"1\" : 09:00-02:00\nКрасная трасса № \"3\"\nУчебный склон\nТрасса для сноутюбинга верхнее плато\nКассы подъемников:\nЦентральная - 09:00-20:00\nНижняя- 09:00-01:00\nПункты оборудования в прокат: 09:00-19:30\nосновной\nдля проживающих\nИнструкторская служба: 09:00-20:00\nРестораны и кафе:\nКафе \"Зоя на лыжах\" - 09:00-20:00\nКафе \"Зоя на склоне\" - 10:00-20:00\nРесторан \"Сойка\" - 08:00-01:00\nЧасы местные; уточняйте перед поездкой.",
+        "source": "https://sviyaga-hills.com/aktualnaya-ezhednevnaya-informaciya"
       },
       "priceDate": "30.12.2026",
       "prices": [
@@ -540,26 +540,26 @@
     }
   ],
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T09:22:59.941Z",
+  "generatedAt": "2026-12-31T17:52:44.440Z",
   "sourceChecks": {
     "sv": {
       "source": "https://sviyaga-hills.com/aktualnaya-ezhednevnaya-informaciya",
-      "checkedAt": "2026-12-31T09:22:59.941Z",
-      "state": "unconfirmed"
+      "checkedAt": "2026-12-31T17:52:44.440Z",
+      "state": "verified"
     },
     "med": {
       "source": "https://goramednaya.ru/",
-      "checkedAt": "2026-12-31T09:22:59.941Z",
+      "checkedAt": "2026-12-31T17:52:44.440Z",
       "state": "changed-needs-review",
       "fingerprint": "5e6f2c05e3cac4edaaed6f2adc52779dbbbfa4bf136175c49178768f403a71cc",
       "needsReview": true,
-      "etag": "\"9fa9f-6634d9ab953b3-gzip\"",
-      "lastModified": "Wed, 23 Dec 2026 14:06:59 GMT",
+      "etag": "\"9fa9f-6634d823fdd18-gzip\"",
+      "lastModified": "Wed, 23 Dec 2026 14:00:09 GMT",
       "reason": "Нет проверенного машиночитаемого формата. Последние подтверждённые данные сохранены."
     },
     "yan": {
       "source": "https://t.me/s/tatneft_zabota",
-      "checkedAt": "2026-12-31T09:22:59.941Z",
+      "checkedAt": "2026-12-31T17:52:44.440Z",
       "state": "changed-needs-review",
       "fingerprint": "0bafb8aa25d3e7a8ef373c58fd0243193b1ce299339812af449c0c1bd0ff68ca",
       "needsReview": true,
@@ -567,35 +567,35 @@
     },
     "abz": {
       "source": "https://t.me/s/abzakovocom",
-      "checkedAt": "2026-12-31T09:22:59.941Z",
+      "checkedAt": "2026-12-31T17:52:44.440Z",
       "state": "changed-needs-review",
-      "fingerprint": "31df85bf60202a5c16ee4f04622f1f0bd7938d7e44a41f54170cdf139518762f",
+      "fingerprint": "08cc11d5c270e2c746edb3a3049e84c1ed0c1f4c527fb75024f702eb647854e4",
       "needsReview": true,
       "reason": "Нет проверенного машиночитаемого формата. Последние подтверждённые данные сохранены."
     },
     "mrat": {
       "source": "https://mratkino.ski-rb.ru/",
-      "checkedAt": "2026-12-31T09:22:59.941Z",
+      "checkedAt": "2026-12-31T17:52:44.440Z",
       "state": "fetch-failed"
     },
     "tak": {
       "source": "https://t.me/s/takmansnow",
-      "checkedAt": "2026-12-31T09:22:59.941Z",
+      "checkedAt": "2026-12-31T17:52:44.440Z",
       "state": "unconfirmed"
     },
     "nec": {
       "source": "https://kurortnechkino.ru/slopes-map",
-      "checkedAt": "2026-12-31T09:22:59.941Z",
+      "checkedAt": "2026-12-31T17:52:44.440Z",
       "state": "review-only",
       "fingerprint": "90b824b0c720c1d46aa3ff72e54057b3e63a68333b258da270ee2f124138bf7e",
       "needsReview": false,
-      "etag": "\"57539-663c27d48ddfe-gzip\"",
+      "etag": "\"57539-663c27d48815d-gzip\"",
       "lastModified": "Tue, 29 Dec 2026 09:33:56 GMT",
       "reason": "Интерактивная карта не содержит проверенной даты."
     },
     "che": {
       "source": "https://chekeril.ru/winter",
-      "checkedAt": "2026-12-31T09:22:59.941Z",
+      "checkedAt": "2026-12-31T17:52:44.440Z",
       "state": "review-only",
       "fingerprint": "21d54195b2da92dfcfc4d9b87fe4e0afa0d41e4238343c6a4d4f82aa6bfc10d8",
       "needsReview": false,
@@ -604,12 +604,12 @@
     },
     "gub": {
       "source": "https://t.me/s/gubaha_sport",
-      "checkedAt": "2026-12-31T09:22:59.941Z",
+      "checkedAt": "2026-12-31T17:52:44.440Z",
       "state": "unconfirmed"
     },
     "geb": {
       "source": "https://t.me/s/gebrei_perm",
-      "checkedAt": "2026-12-31T09:22:59.941Z",
+      "checkedAt": "2026-12-31T17:52:44.440Z",
       "state": "unconfirmed"
     }
   }
